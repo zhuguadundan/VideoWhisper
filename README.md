@@ -1,6 +1,8 @@
 # VideoWhisper - 视频智语 🎥✨
 
-> 当前版本：v3.9.0 | 最后更新：2026-3-14
+> 当前源码版本：v3.9.0（2026-03-14）
+>
+> `/api/health` 的版本号取自环境变量 `APP_VERSION`。自行构建 Docker 镜像时，可用 `--build-arg APP_VERSION=3.9.0` 指定版本。
 
 本项目完全依赖硅基流动服务，如未注册请点击下方邀请链接注册可获14元赠金
 https://cloud.siliconflow.cn/i/uy4d8V8Y
@@ -167,7 +169,7 @@ pytest -q tests/test_api_result_and_management.py
 
 ## 📄 许可证
 
-本项目采用 **MIT 许可证**
+本项目采用 [MIT 许可证](LICENSE)。
 
 ## 致谢
 

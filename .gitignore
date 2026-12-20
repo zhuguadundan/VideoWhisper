@@ -49,6 +49,9 @@ output/
 logs/
 *.log
 cookies.txt
+/temp_num.txt
+/cookie_analysis.html
+/.claude/settings.local.json
 .pytest_cache/
 .ruff_cache/
 .coverage
